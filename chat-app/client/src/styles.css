@@ -1,0 +1,14 @@
+
+body { font-family: Arial, Helvetica, sans-serif; background:#fffaf0; color:#332; margin:0; }
+.container{max-width:900px;margin:0 auto;padding:16px;}
+.header{background:#ffd8a8;padding:12px;text-align:center;font-weight:700}
+.loginBox{display:flex;flex-direction:column;align-items:center;margin-top:40px}
+.input{padding:8px;border-radius:6px;border:1px solid #ccc;width:220px}
+.button{background:#ff8a00;color:white;padding:8px 12px;border-radius:6px;border:none;cursor:pointer;margin-top:12px}
+.chatBox{display:flex;flex-direction:column;align-items:center;margin-top:20px}
+.messages{width:100%;max-width:720px;height:320px;border:1px solid #ddd;padding:12px;overflow:auto;background:#fff}
+.message{padding:6px;margin-bottom:6px;border-radius:6px}
+.system{color:#666;font-style:italic}
+.user{background:#fff8e6}
+.inputRow{display:flex;gap:8px;margin-top:12px}
+.inputRow input{flex:1;padding:8px;border-radius:6px;border:1px solid #ccc}
